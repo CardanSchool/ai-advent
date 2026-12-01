@@ -1,0 +1,12 @@
+{
+  "name": "cardan-school",
+  "description": "Herramientas abiertas de Cardan School",
+  "owner": { "name": "Cardan School" },
+  "plugins": [
+    {
+      "name": "ai-advent",
+      "source": "./",
+      "description": "El calendario de adviento de tu producto: 25 días, una idea al día y una tarjeta para compartir."
+    }
+  ]
+}

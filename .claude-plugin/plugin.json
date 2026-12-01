@@ -1,0 +1,17 @@
+{
+  "name": "ai-advent",
+  "description": "El calendario de adviento de tu producto: 25 días, una idea al día y una tarjeta para compartir, en un solo archivo HTML.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Cardan School"
+  },
+  "homepage": "https://www.cardanschool.com/es",
+  "repository": "https://github.com/CardanSchool/ai-advent",
+  "license": "MIT",
+  "keywords": [
+    "advent-calendar",
+    "calendario-de-adviento",
+    "marketing",
+    "ai-agents"
+  ]
+}

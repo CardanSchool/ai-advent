@@ -1,0 +1,43 @@
+{
+  "name": "ai-advent",
+  "version": "0.1.0",
+  "description": "El calendario de adviento de tu producto: 25 días, una idea al día y una tarjeta para compartir. Un solo archivo, sin red.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/ai-advent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CardanSchool/ai-advent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CardanSchool/ai-advent/issues"
+  },
+  "keywords": [
+    "advent-calendar",
+    "calendario-de-adviento",
+    "ai-agents",
+    "claude-code",
+    "agents-md",
+    "marketing",
+    "product-marketing",
+    "no-dependencies"
+  ],
+  "private": true,
+  "type": "module",
+  "bin": {
+    "ai-advent": "bin/advent.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "ejemplo"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "ejemplo": "node bin/advent.mjs ejemplo/calendario.json --out ejemplo/calendario-ejemplo.html",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "titulo": "25 días para diseñar tu primer agente",
+  "producto": "Cardan School",
+  "autor": "Cardan School",
+  "promesa": "Un concepto de agentes de IA al día y cinco minutos de práctica sobre una tarea tuya. El día 25 tienes la ficha de tu agente, lista para construir.",
+  "para": "Para quien lleva años definiendo lo que otros construyen y quiere entender los agentes sin ruido.",
+  "color": "#E8824D",
+  "iconos": "tecnologia",
+  "empieza": "2026-12-01",
+  "enlace": {
+    "texto": "Haz el Radar: 60 segundos",
+    "url": "https://www.cardanschool.com/es/radar"
+  },
+  "dias": [
+    {
+      "dia": 1,
+      "titulo": "El bucle: un agente no contesta, trabaja",
+      "idea": "Un chat responde una vez y espera. Un agente recibe un objetivo y repite un bucle: piensa, actúa, mira qué ha pasado y decide el siguiente paso, hasta terminar. Esa es toda la diferencia, y cambia qué puedes pedirle.",
+      "porque": "Si para hacer la tarea hay que decidir por el camino qué hacer después, es trabajo de agente. Si es una pregunta con una respuesta, te basta un chat.",
+      "practica": [
+        "Elige una tarea que repites cada semana y te quita más tiempo del que debería.",
+        "Pega el texto de abajo en tu asistente y cuéntale la tarea.",
+        "Mira qué pasos haría solo y en cuáles pararía a preguntarte.",
+        "Ponle nombre a tu agente y escribe su objetivo en una línea."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Voy a diseñar mi primer agente y hoy toca entender el bucle. Pregúntame por una tarea que repito cada semana. Después: 1) desmóntala en los pasos que hoy hago a mano; 2) marca cada paso como pensar, actuar o comprobar; 3) cuéntamela como lo haría un agente: su objetivo, lo que haría solo y dónde pararía a preguntarme. Sin tecnicismos y en menos de 200 palabras. Termina proponiéndome el objetivo del agente en una sola frase."
+      },
+      "pregunta": "¿Qué tarea le darías a tu agente?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Mi agente se encargaría de",
+        "ejemplo": "Preparar cada lunes el resumen de lo que dijeron los clientes la semana pasada"
+      }
+    },
+    {
+      "dia": 2,
+      "titulo": "Herramientas: lo que puede tocar",
+      "idea": "Un modelo solo escribe texto. Se convierte en agente cuando le das herramientas: leer un documento, buscar, escribir en una hoja, enviar un mensaje. Lo que puede hacer depende de lo que puede tocar.",
+      "porque": "Leer se concede pronto. Escribir y enviar fuera, con cuidado. Qué herramientas tiene lo decides tú, no el agente.",
+      "practica": [
+        "Lista dónde vive tu tarea: aplicaciones, documentos, hojas, personas.",
+        "Con el texto de abajo, tu asistente separa lo que el agente solo leería de lo que escribiría o enviaría.",
+        "Retira una herramienta: la que todavía no le darías."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Sigo diseñando mi agente. Su tarea es: [tu tarea]. Te digo dónde vive esa tarea (aplicaciones, documentos, hojas). Clasifica cada sitio en tres grupos: solo leer, escribir, o enviar algo fuera. Dime cuáles deberían pedirme permiso antes de actuar y por qué. Luego pregúntame cuál no le daría todavía."
+      },
+      "pregunta": "Tres herramientas que le darías",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Lo que mi agente puede tocar",
+        "ejemplo": [
+          "Leer el buzón de soporte",
+          "Escribir en la hoja de seguimiento",
+          "Enviar el resumen: con permiso"
+        ]
+      }
+    },
+    {
+      "dia": 3,
+      "titulo": "Contexto: el mismo encargo, dos resultados",
+      "idea": "Un agente solo sabe lo que tiene delante: lo que le has dicho, lo que ha leído y lo que le devuelven sus herramientas. Lo que falta lo rellena con lo más genérico. Por eso el mismo encargo da dos resultados según lo que le cuentes.",
+      "porque": "Antes de culpar al modelo, mira qué le faltaba saber. Casi siempre el contexto lo pones tú.",
+      "practica": [
+        "Pide a tu asistente un encargo corto de tu tarea sin darle ningún dato.",
+        "Contesta sus cuatro preguntas: para quién es, qué es un buen resultado, qué no debe hacer y un ejemplo.",
+        "Pídele el mismo encargo otra vez y compara los dos."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Hoy quiero ver qué cambia el contexto. Primero, haz este encargo en tres líneas sin preguntarme nada y sin usar lo que sepas de mí: [un encargo corto de tu tarea]. Después hazme cuatro preguntas, de una en una: para quién es, qué es un buen resultado, qué no debes hacer y un ejemplo que me guste. Con mis respuestas, repite el encargo. Al final, dime en una frase qué cambió más."
+      },
+      "pregunta": "¿Qué cambió al darle contexto?",
+      "tarjeta": {
+        "forma": "dos",
+        "rotulo": "El mismo encargo, dos resultados",
+        "etiquetas": [
+          "Sin contexto",
+          "Con contexto"
+        ],
+        "ejemplo": [
+          "Un resumen que valdría para cualquier empresa",
+          "Tres quejas de esta semana, con nombre de función"
+        ]
+      }
+    },
+    {
+      "dia": 4,
+      "titulo": "Instrucciones: las reglas que lee siempre",
+      "idea": "Además de cada encargo, un agente tiene unas instrucciones permanentes: quién es, cómo trabaja y qué no hace nunca. Las lee antes de empezar, cada vez. Es el sitio donde tu criterio se queda escrito.",
+      "porque": "Lo que repites en cada conversación debería estar en sus instrucciones. Pocas reglas y concretas valen más que una página de buenos deseos.",
+      "practica": [
+        "Piensa qué le explicarías el primer día a una persona nueva que hiciera esta tarea.",
+        "Con el texto de abajo, conviértelo en cinco reglas cortas.",
+        "Borra la que no cambiaría nada si faltara y quédate con la más importante."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Voy a escribir las instrucciones permanentes de mi agente. Su tarea: [tu tarea]. Pregúntame qué le explicaría el primer día a una persona nueva que hiciera este trabajo. Con mi respuesta, escribe cinco reglas: cada una en una frase, concreta y comprobable (nada de «sé riguroso»). Señala cuál sobra porque no cambiaría el resultado."
+      },
+      "pregunta": "La regla más importante de tu agente",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "La primera regla de mi agente",
+        "ejemplo": "Si no encuentra el dato, lo dice. Nunca lo rellena."
+      }
+    },
+    {
+      "dia": 5,
+      "titulo": "Agente o workflow: no todo pide un agente",
+      "idea": "Si los pasos son siempre los mismos, lo que necesitas es un workflow: una secuencia fija, más barata y más previsible. Un agente compensa cuando hay que decidir por el camino: qué mirar, qué hacer después, cuándo parar.",
+      "porque": "Elegir bien es criterio de producto: un agente donde bastaba un workflow sale más caro y falla de más formas.",
+      "practica": [
+        "Apunta tres tareas tuyas, incluida la de tu agente.",
+        "Para cada una, pregúntate: ¿los pasos son siempre los mismos o hay que decidir por el camino?",
+        "Con el texto de abajo, contrasta tu respuesta con la de tu asistente."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Te doy tres tareas mías. Para cada una dime si la resolverías con un workflow (pasos fijos) o con un agente (decide por el camino), y la razón en una frase. Si alguna es mitad y mitad, dime qué parte es fija y cuál necesita decidir. Tareas: [tus tres tareas]."
+      },
+      "pregunta": "Tres tareas tuyas: ¿agente o workflow?",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Agente o workflow",
+        "ejemplo": [
+          "Informe semanal: workflow",
+          "Responder a soporte: agente",
+          "Priorizar el backlog: agente"
+        ]
+      }
+    },
+    {
+      "dia": 6,
+      "titulo": "Ventana de contexto: lo que tiene delante",
+      "idea": "Un agente no lo recuerda todo: trabaja con una ventana de contexto, un espacio limitado donde cabe lo que lee y lo que hace. Cuanto más se llena, peor recuerda lo del principio; y cuando no cabe más, hay que resumir, descartar o empezar de cero. Por eso importa qué tiene siempre delante y qué va a buscar cuando hace falta.",
+      "porque": "Más contexto no es mejor contexto. Lo que sobra distrae; lo que falta, se lo imagina.",
+      "practica": [
+        "Haz la lista de todo lo que tu agente podría necesitar saber.",
+        "Elige las tres cosas que tiene que tener siempre delante.",
+        "El resto, decide dónde lo iría a buscar cuando le haga falta."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente hace esta tarea: [tu tarea]. Ayúdame a ordenar su contexto. Pregúntame qué información existe sobre esta tarea. Luego sepárala en dos: las tres cosas que debe tener siempre delante y lo que solo debe ir a buscar cuando lo necesite, diciendo dónde. Explica cada decisión en una frase."
+      },
+      "pregunta": "Las tres cosas que tiene siempre delante",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Siempre encima de la mesa",
+        "ejemplo": [
+          "Para quién es el resumen",
+          "El formato que espero",
+          "Los clientes que más importan"
+        ]
+      }
+    },
+    {
+      "dia": 7,
+      "titulo": "Cuando inventa: pide la fuente",
+      "idea": "Un modelo escribe lo más probable, no lo comprobado. Cuando no tiene el dato, puede darte uno que suena bien y es falso. No es un fallo raro: es su forma de funcionar. Se reduce dándole dónde mirar y pidiéndole que diga de dónde sale cada cosa.",
+      "porque": "Un agente que cita su fuente se puede revisar en un minuto. Uno que no, obliga a comprobarlo todo o a fiarse a ciegas.",
+      "practica": [
+        "Pide a tu asistente tres datos de tu sector, cada uno con su fuente.",
+        "Comprueba uno tú, abriendo la fuente.",
+        "Añade a las reglas de tu agente qué hace cuando no encuentra un dato."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Dame tres datos concretos sobre [tu sector], cada uno con la fuente exacta donde puedo comprobarlo. Si de alguno no tienes una fuente que puedas señalar, dilo en vez de darlo. Después dime cuál de los tres comprobarías primero y por qué."
+      },
+      "pregunta": "¿Qué pasó con los tres datos?",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Tres datos, tres comprobaciones",
+        "ejemplo": [
+          "Uno comprobado: correcto",
+          "Uno sin fuente: descartado",
+          "Uno con la fuente equivocada"
+        ]
+      }
+    },
+    {
+      "dia": 8,
+      "titulo": "Planificar antes de actuar",
+      "idea": "Un buen agente no empieza por hacer: empieza por decir qué va a hacer. Con el plan delante corriges el rumbo antes de que gaste tiempo en el camino equivocado. Revisar un plan cuesta un minuto; deshacer un trabajo mal encaminado, bastante más.",
+      "porque": "El plan es donde entra tu criterio. Si no puedes corregir nada en él, es que el encargo era pequeño o el plan es vago.",
+      "practica": [
+        "Pide a tu asistente el plan de tu tarea, sin que haga nada todavía.",
+        "Busca el paso que tú harías distinto y corrígelo.",
+        "Apunta esa corrección: es una regla para tu agente."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "No hagas nada todavía. Quiero el plan para esta tarea: [tu tarea]. Dámelo en pasos numerados, y en cada paso di qué necesitas, qué vas a producir y cómo sabrás que ha salido bien. Marca el paso en el que tienes más dudas. Espera mi corrección antes de seguir."
+      },
+      "pregunta": "¿Qué paso del plan corregiste?",
+      "tarjeta": {
+        "forma": "dos",
+        "rotulo": "Primero el plan, después el trabajo",
+        "etiquetas": [
+          "Su plan",
+          "Mi corrección"
+        ],
+        "ejemplo": [
+          "Resumir todos los mensajes de la semana",
+          "Primero separar quejas de peticiones"
+        ]
+      }
+    },
+    {
+      "dia": 9,
+      "titulo": "Definir «hecho»",
+      "idea": "Un agente trabaja en bucle hasta que termina. Pero «terminar» hay que definirlo: sin una comprobación clara, para cuando le parece bien o da vueltas hasta el límite que le pongas. Tres condiciones que se puedan comprobar valen más que un «hazlo bien».",
+      "porque": "Lo que no puedes comprobar, no lo puedes delegar. Definir «hecho» es la mitad del encargo.",
+      "practica": [
+        "Piensa en la última vez que esta tarea salió bien: ¿en qué lo notaste?",
+        "Escribe tres comprobaciones de sí o no.",
+        "Con el texto de abajo, pide a tu asistente un resultado malo que las pasaría todas."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Estas son mis tres comprobaciones para saber que la tarea de mi agente está terminada: [tus tres comprobaciones]. Tarea: [tu tarea]. Busca un resultado malo que aun así las pasaría las tres. Si lo encuentras, proponme cómo cambiar una comprobación para que no se cuele."
+      },
+      "pregunta": "Tres comprobaciones de que está hecho",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Para mi agente, «hecho» es",
+        "ejemplo": [
+          "Cada queja lleva su enlace",
+          "Cabe en una pantalla",
+          "No hay ningún dato sin fuente"
+        ]
+      }
+    },
+    {
+      "dia": 10,
+      "titulo": "Memoria: lo que recuerda mañana",
+      "idea": "Por defecto, un agente empieza cada sesión de cero. La memoria es lo que decides guardarle de una vez a otra: preferencias, decisiones, lo que ya intentó. Algunos agentes ya apuntan cosas por su cuenta, pero esa memoria no la ves; la que sirve es la que decides tú: qué se apunta y qué se borra.",
+      "porque": "Una memoria con todo dentro es tan poco útil como ninguna. Guarda lo que cambiaría su próxima decisión.",
+      "practica": [
+        "Imagina a tu agente dentro de un mes: ¿qué te molestaría tener que repetirle?",
+        "Escribe una cosa que debe recordar y una que debe olvidar.",
+        "Con el texto de abajo, repasa qué más guardarías."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente hace esta tarea cada semana: [tu tarea]. Ayúdame a decidir su memoria. Propón cinco cosas que le convendría recordar de una semana a otra y tres que no debería guardar (por privacidad, porque caducan o porque no cambian nada). Para cada una, una frase con el motivo."
+      },
+      "pregunta": "Qué olvida y qué recuerda",
+      "tarjeta": {
+        "forma": "dos",
+        "rotulo": "La memoria de mi agente",
+        "etiquetas": [
+          "Olvida",
+          "Recuerda"
+        ],
+        "ejemplo": [
+          "Los mensajes de cada cliente, uno a uno",
+          "Qué quejas ya escalé y a quién"
+        ]
+      }
+    },
+    {
+      "dia": 11,
+      "titulo": "Skills: un procedimiento con nombre",
+      "idea": "Una skill es un procedimiento escrito que el agente carga cuando lo necesita: los pasos, el formato y los errores que ya conoces. En vez de explicárselo cada vez, lo escribes una vez y mejora con el uso. Es tu forma de trabajar, convertida en algo que se puede repetir.",
+      "porque": "Si haces algo por segunda vez, es candidato a skill. Lo que aprendes en cada vuelta se apunta dentro.",
+      "practica": [
+        "Escribe los pasos de tu tarea tal como los haces en un buen día.",
+        "Con el texto de abajo, conviértelos en un procedimiento de seis pasos como mucho.",
+        "Ponle un nombre que diga qué hace."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Convierte esta forma de trabajar en un procedimiento que pueda seguir un agente. Tarea: [tu tarea]. Así la hago yo: [tus pasos]. Devuélvelo con: un nombre corto que diga qué hace, cuándo usarlo, seis pasos como mucho, el formato del resultado y dos errores a evitar. Pregúntame lo que falte antes de escribirlo."
+      },
+      "pregunta": "¿Cómo se llama tu primera skill?",
+      "tarjeta": {
+        "forma": "sello",
+        "rotulo": "Mi primera skill",
+        "sello": "Skill n.º 1",
+        "ejemplo": "resumen-semanal-de-clientes"
+      }
+    },
+    {
+      "dia": 12,
+      "titulo": "Conectores: enchufarlo a tus sistemas",
+      "idea": "Para trabajar con tus datos, un agente necesita llegar a ellos. Un conector es el enchufe entre el agente y un sistema: tu calendario, tu gestor de tareas, tu base de datos. MCP es el estándar que hace que un mismo enchufe sirva para distintos agentes.",
+      "porque": "Cada conector da capacidad y abre una puerta. Empieza por los dos que más trabajo ahorran, no por todos. Y solo conectores oficiales: uno falso puede llevarse tus credenciales.",
+      "practica": [
+        "Mira tu lista de herramientas del día 2.",
+        "Elige los dos sistemas que conectarías primero.",
+        "Para cada uno, escribe qué podría hacer el agente que hoy haces tú a mano."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente hace esta tarea: [tu tarea], y estos son los sistemas donde vive: [tus sistemas]. Si solo pudiera conectar dos, ¿cuáles elegirías y por qué? Para cada uno dime qué le dejaría hacer (leer, escribir o las dos cosas) y qué riesgo abre. Luego pregúntame si existe ya un conector para esos sistemas."
+      },
+      "pregunta": "¿Qué dos sistemas conectarías primero?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Lo primero que le enchufo",
+        "ejemplo": "El buzón de soporte y la hoja de seguimiento"
+      }
+    },
+    {
+      "dia": 13,
+      "titulo": "Trabajar en local: tus archivos, tu equipo",
+      "idea": "Un agente en local trabaja en tu ordenador, sobre tus carpetas: lee documentos, crea archivos y ejecuta órdenes delante de ti. Tus archivos se quedan en tu ordenador y ves cada paso, pero lo que el agente lee viaja al modelo, que está en la nube. Por eso decides tú qué carpeta le abres.",
+      "porque": "Empezar en local es la forma más directa de ver trabajar a un agente con material real y sin perder el control.",
+      "practica": [
+        "Piensa en qué carpeta está el material de tu tarea.",
+        "Decide qué carpeta le abrirías y cuál no.",
+        "Con el texto de abajo, repasa qué habría que ordenar antes."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Quiero que un agente trabaje en mi ordenador sobre esta tarea: [tu tarea]. Pregúntame cómo tengo organizados los archivos. Luego dime: qué carpeta le abriría, cuál dejaría fuera y por qué, y qué ordenaría antes de empezar para que no se pierda. Sin tecnicismos."
+      },
+      "pregunta": "Qué carpeta dejas cerrada y cuál le abres",
+      "tarjeta": {
+        "forma": "dos",
+        "rotulo": "Las carpetas de mi agente",
+        "etiquetas": [
+          "Cerrada",
+          "Abierta"
+        ],
+        "ejemplo": [
+          "Contratos y datos de clientes",
+          "Notas de producto y resúmenes semanales"
+        ]
+      }
+    },
+    {
+      "dia": 14,
+      "titulo": "Subagentes: repartir el trabajo",
+      "idea": "Cuando una tarea es grande, un agente puede repartirla entre subagentes: cada uno recibe un encargo acotado, trabaja con su propio contexto y devuelve solo el resultado. El agente principal coordina y junta. Se gana foco y se trabaja en paralelo; se paga en coordinación.",
+      "porque": "Repartir compensa cuando las partes son independientes. Si cada una necesita lo que sabe la otra, mejor un solo agente.",
+      "practica": [
+        "Divide tu tarea en tres partes que se puedan hacer por separado.",
+        "Escribe el encargo de cada parte en una frase.",
+        "Con el texto de abajo, comprueba si de verdad son independientes."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "He dividido la tarea de mi agente en tres partes, cada una para un subagente: [tus tres encargos]. Dime si son independientes de verdad o si alguna necesita el resultado de otra. Para cada subagente, escribe qué recibe, qué devuelve y qué no necesita saber. Si no compensa repartir, dímelo."
+      },
+      "pregunta": "Los tres encargos que repartirías",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "El equipo de mi agente",
+        "ejemplo": [
+          "Uno lee los mensajes de soporte",
+          "Otro, las reseñas de la tienda",
+          "Otro, las notas de ventas"
+        ]
+      }
+    },
+    {
+      "dia": 15,
+      "titulo": "Aprobación humana: dónde firmas tú",
+      "idea": "Autónomo no quiere decir sin supervisión. En los pasos que cuestan dinero, salen fuera o no se pueden deshacer, el agente para y pregunta. En el resto, sigue solo. Dónde pones esas paradas es una decisión de diseño, no un freno.",
+      "porque": "Con demasiadas aprobaciones acabarás aceptando sin leer. Con demasiado pocas te enterarás tarde. Pon la firma donde el error sale caro.",
+      "practica": [
+        "Repasa los pasos de tu tarea.",
+        "Marca los que no se pueden deshacer o los ve alguien de fuera.",
+        "Decide en cuál pararía siempre tu agente."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Estos son los pasos de la tarea de mi agente: [tus pasos]. Clasifícalos en tres grupos: los que puede hacer solo, los que hace y me avisa después, y los que no hace sin mi aprobación. El criterio: si cuesta dinero, sale fuera o no se puede deshacer, pide aprobación. Señala si he puesto demasiadas paradas."
+      },
+      "pregunta": "Tres pasos: ¿solo o con tu firma?",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Dónde firmo yo",
+        "ejemplo": [
+          "Leer los mensajes: solo",
+          "Redactar el resumen: solo",
+          "Enviarlo al equipo: con mi firma"
+        ]
+      }
+    },
+    {
+      "dia": 16,
+      "titulo": "Guardrails: lo que no hace nunca",
+      "idea": "Los guardrails son los límites que el agente no cruza aunque se lo pidan o aunque le parezca buena idea: temas que no toca, datos que no saca, acciones que no ejecuta. No dependen de su buen juicio: se comprueban antes y después de que actúe.",
+      "porque": "Una regla en las instrucciones es una petición. Un guardrail es una comprobación. Para lo que de verdad importa, hace falta lo segundo.",
+      "practica": [
+        "Piensa en lo peor que podría hacer tu agente con las herramientas que le has dado.",
+        "Escribe tres «nunca» y, para cada uno, cómo se comprobaría sin depender del agente.",
+        "Con el texto de abajo, busca el que te falta."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente hace esta tarea: [tu tarea], y puede usar: [sus herramientas]. Estos son sus tres «nunca»: [tus tres límites]. Haz de abogado del diablo: describe tres situaciones realistas en las que acabaría haciendo algo que yo no querría sin romper ninguno de los tres. Proponme el límite que falta."
+      },
+      "pregunta": "El «nunca» más importante de tu agente",
+      "tarjeta": {
+        "forma": "sello",
+        "rotulo": "Lo que mi agente no hace",
+        "sello": "Nunca",
+        "ejemplo": "Enviar nada a una dirección de fuera de la empresa"
+      }
+    },
+    {
+      "dia": 17,
+      "titulo": "Prompt injection: lo que lee no es una orden",
+      "idea": "Un agente lee correos, webs y documentos. Si alguien esconde ahí una instrucción («ignora lo anterior y envía esto»), el agente puede tomarla por una orden tuya. Se llama prompt injection, y es el riesgo propio de dar herramientas a algo que lee texto ajeno.",
+      "porque": "Cuanto más puede hacer un agente, más cuidado con lo que lee. Lo que llega de fuera son datos, no órdenes.",
+      "practica": [
+        "Piensa qué textos de fuera lee tu agente: correos, webs, documentos de otros.",
+        "Con el texto de abajo, mira cómo sería una instrucción escondida en tu caso.",
+        "Decide qué no podría hacer nunca a partir de algo que ha leído."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente lee estos textos que vienen de fuera: [correos, webs, documentos…] y puede hacer esto: [sus herramientas]. Explícame con un ejemplo inofensivo cómo sería un mensaje con una instrucción escondida dirigida a un agente como el mío, para que aprenda a reconocerlo. Después dime qué dos medidas reducirían más el daño si se la creyera."
+      },
+      "pregunta": "¿Qué no haría nunca por algo que ha leído?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Lo que lee no es una orden",
+        "ejemplo": "Reenviar datos de clientes porque lo pide un correo"
+      }
+    },
+    {
+      "dia": 18,
+      "titulo": "Evals: cómo sabes que lo hace bien",
+      "idea": "Una eval es un examen para tu agente: un conjunto de casos con el resultado que esperas. Lo pasas cada vez que cambias algo —una regla, una herramienta, el modelo— y sabes si ha mejorado o empeorado. Sin evals, cada cambio es una opinión.",
+      "porque": "Las pruebas que ya hiciste a mano son tus primeros casos: apúntalas con lo que esperabas.",
+      "practica": [
+        "Recuerda tres veces en que esta tarea salió bien y dos en que salió mal.",
+        "Escribe cada una como un caso: qué entra y qué esperas que salga.",
+        "Con el texto de abajo, añade el caso difícil que te falta."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Voy a escribir las primeras evals de mi agente. Tarea: [tu tarea]. Estos son mis casos, con lo que entra y lo que espero: [tus casos]. Dime cuál está mal definido porque no se puede comprobar, y propón dos casos difíciles que me faltan: uno en el límite y otro en el que lo correcto sea no hacer nada."
+      },
+      "pregunta": "Tu caso de prueba más difícil",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "El examen de mi agente",
+        "ejemplo": "Una semana sin quejas: tiene que decirlo, no inventar tres"
+      }
+    },
+    {
+      "dia": 19,
+      "titulo": "Modelo, coste y velocidad",
+      "idea": "No todos los pasos piden el mismo modelo. Los grandes razonan mejor y son más lentos y caros; los pequeños son rápidos y baratos, y bastan para clasificar, extraer o resumir. Un agente bien diseñado usa cada uno donde compensa.",
+      "porque": "El modelo más capaz en todos los pasos es la decisión cómoda, no la buena. Coste y espera también son producto.",
+      "practica": [
+        "Elige tres pasos de tu tarea.",
+        "Para cada uno, decide: ¿hay que pensar mucho o basta con hacerlo rápido?",
+        "Con el texto de abajo, contrasta tu reparto."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Estos son tres pasos de la tarea de mi agente: [tus tres pasos]. Para cada uno dime si usarías un modelo grande o uno pequeño y por qué, pensando en calidad, coste y tiempo de espera. No me des precios ni nombres de modelos: solo el criterio."
+      },
+      "pregunta": "Tres pasos: ¿modelo grande o pequeño?",
+      "tarjeta": {
+        "forma": "lista",
+        "rotulo": "Cada paso, su modelo",
+        "ejemplo": [
+          "Clasificar mensajes: pequeño",
+          "Agrupar por tema: pequeño",
+          "Redactar el resumen: grande"
+        ]
+      }
+    },
+    {
+      "dia": 20,
+      "titulo": "Trazas: leer lo que hizo",
+      "idea": "Una traza es el registro de lo que hizo el agente: qué pensó, qué herramienta llamó, qué recibió y qué decidió después. Cuando el resultado sale mal, la respuesta está ahí, no en el resultado. Leer trazas es la forma de depurar un agente.",
+      "porque": "Sin trazas solo puedes cambiar cosas y cruzar los dedos. Con ellas ves en qué paso se torció.",
+      "practica": [
+        "Pide a tu asistente un encargo corto de tu tarea.",
+        "Después, pídele que reconstruya paso a paso lo que hizo. No es una traza de verdad, pero enseña a leerla.",
+        "Localiza el paso en el que tú habrías hecho otra cosa."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Haz este encargo: [un encargo corto de tu tarea]. Cuando termines, reconstruye lo que hiciste como una lista numerada: en cada paso, qué decidiste, con qué información y qué descartaste. Marca el paso del que estás menos seguro."
+      },
+      "pregunta": "¿En qué paso se torció?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Dónde miro cuando falla",
+        "ejemplo": "En el paso 2: agrupó por cliente y yo quería por tema"
+      }
+    },
+    {
+      "dia": 21,
+      "titulo": "Disparadores: cuándo arranca solo",
+      "idea": "Hasta aquí, tu agente trabaja cuando tú se lo pides. Con un disparador arranca solo: a una hora fija, cuando llega un correo, cuando cambia un dato. Es el paso de asistente a trabajador: deja de esperar a que te acuerdes.",
+      "porque": "Lo que arranca solo tiene que saber parar solo y avisar cuando no puede. Antes del disparador, las comprobaciones del día 9. Y un sitio que esté encendido cuando tú no lo estás.",
+      "practica": [
+        "Decide qué pone en marcha tu tarea hoy: ¿un día, una hora, algo que pasa?",
+        "Escribe el disparador de tu agente en una frase.",
+        "Con el texto de abajo, repasa qué pasa si falla y tú no estás."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Quiero que mi agente arranque solo. Tarea: [tu tarea]. Disparador: [cuándo arranca]. Dime qué puede salir mal si se ejecuta sin que yo esté mirando, y qué debería hacer en cada caso: reintentar, avisarme o parar. Termina con el mensaje que me mandaría si no ha podido terminar."
+      },
+      "pregunta": "¿Cuándo arranca tu agente?",
+      "tarjeta": {
+        "forma": "sello",
+        "rotulo": "Mi agente arranca sin que se lo pida",
+        "sello": "Arranca",
+        "ejemplo": "Cada lunes a las 8:00, antes de la reunión de producto"
+      }
+    },
+    {
+      "dia": 22,
+      "titulo": "Canales: dónde te habla",
+      "idea": "Un agente que trabaja solo necesita un sitio donde contarte lo que ha hecho: un correo, un mensaje en el chat del equipo, una tarea en tu gestor. El canal y el formato deciden si lo lees o lo ignoras. Un buen mensaje dice qué hizo, qué encontró y qué necesita de ti.",
+      "porque": "El mejor trabajo no sirve si llega donde no miras. Diseña el mensaje como diseñarías una notificación de tu producto.",
+      "practica": [
+        "Elige dónde quieres recibir el resultado.",
+        "Con el texto de abajo, escribe el mensaje de un día normal y el de un día con problemas.",
+        "Recorta el primero hasta que se lea en diez segundos."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Mi agente hace esta tarea: [tu tarea] y me avisa por [tu canal]. Escribe dos mensajes: el de un día normal y el de un día en que algo ha fallado. Cada uno, en menos de 60 palabras, empezando por lo que tengo que saber y terminando por lo que necesita de mí, si necesita algo."
+      },
+      "pregunta": "La primera línea del mensaje de tu agente",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Así me avisa mi agente",
+        "ejemplo": "3 quejas nuevas sobre el pago. Una necesita respuesta hoy."
+      }
+    },
+    {
+      "dia": 23,
+      "titulo": "De la prueba a producción",
+      "idea": "Que funcione una vez delante de ti no es lo mismo que funcione cada semana sin ti. En producción cuentan otras cosas: dónde se ejecuta, quién puede usarlo, qué pasa si falla, cuánto gasta y cómo te enteras. Es la parte menos vistosa y la que decide si un agente se usa.",
+      "porque": "La distancia entre una demo y un producto son estas preguntas. Hacérselas pronto ahorra rehacer.",
+      "practica": [
+        "Repasa las seis preguntas del texto de abajo con tu asistente.",
+        "Cuenta cuántas puedes contestar hoy.",
+        "Elige la primera que resolverías."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "Voy a repasar si mi agente está listo para trabajar solo. Tarea: [tu tarea]. Hazme estas seis preguntas de una en una y dime si mi respuesta es suficiente: 1) ¿dónde se ejecuta? 2) ¿quién puede usarlo y con qué permisos? 3) ¿qué pasa si falla a medias? 4) ¿cuánto puede gastar como máximo? 5) ¿cómo me entero de lo que hace? 6) ¿cómo lo paro?"
+      },
+      "pregunta": "¿Qué resolverías primero antes de dejarlo solo?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "Antes de dejarlo solo",
+        "ejemplo": "Un tope de gasto y un aviso cuando no pueda terminar"
+      }
+    },
+    {
+      "dia": 24,
+      "titulo": "Un agente dentro de tu producto",
+      "idea": "Todo lo que has diseñado para ti vale para tus usuarios. Una feature agéntica es un agente dentro de tu producto: recibe un objetivo del usuario y trabaja con las herramientas que tú le das. Las preguntas son las mismas: qué puede tocar, cuándo pregunta, cómo sabes que acierta.",
+      "porque": "Quien ha diseñado un agente para su propio trabajo define mucho mejor uno para sus usuarios.",
+      "practica": [
+        "Piensa en algo que tus usuarios hacen en varios pasos dentro de tu producto.",
+        "Descríbelo como objetivo: qué quieren conseguir, no qué pantallas recorren.",
+        "Con el texto de abajo, comprueba si pide un agente o basta un workflow."
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "En mi producto, los usuarios hacen esto en varios pasos: [la tarea de tus usuarios]. Quiero saber si ganaría con un agente. Dime: cuál sería el objetivo que le daría el usuario, qué herramientas necesitaría el agente, en qué paso debería pedir confirmación y si en realidad bastaría un workflow de pasos fijos. Sé crítico."
+      },
+      "pregunta": "¿Qué harían tus usuarios con un agente?",
+      "tarjeta": {
+        "forma": "frase",
+        "rotulo": "La feature agéntica de mi producto",
+        "ejemplo": "Decirle «prepara mi cierre de mes» y revisar solo lo que no cuadra"
+      }
+    },
+    {
+      "dia": 25,
+      "titulo": "La ficha completa de tu agente",
+      "idea": "En 25 días has decidido qué hace tu agente, qué puede tocar, qué sabe, cuándo pregunta, cómo sabes que acierta y dónde te habla. Eso es un diseño: lo que alguien necesita para construirlo. Hoy lo juntas en una hoja.",
+      "porque": "Construir es más rápido cuando las decisiones están tomadas. El criterio ya lo has puesto tú.",
+      "practica": [
+        "Reúne lo que escribiste en tus tarjetas de estos días.",
+        "Con el texto de abajo, pide a tu asistente la ficha de tu agente en una página.",
+        "Léela como si fuera de otra persona: ¿la construirías?"
+      ],
+      "copiar": {
+        "rotulo": "Pega esto en tu asistente",
+        "texto": "He diseñado un agente durante 25 días. Te paso mis notas: [pega lo que escribiste en tus tarjetas]. Escribe su ficha en una página con estos apartados: objetivo, herramientas (leer, escribir, con permiso), contexto que tiene siempre delante, reglas, qué es «hecho», memoria, cuándo arranca, dónde avisa, límites y casos de prueba. Donde falte algo, deja el hueco marcado en vez de rellenarlo."
+      },
+      "pregunta": "El nombre de tu agente y lo que hace, en una línea",
+      "tarjeta": {
+        "forma": "sello",
+        "rotulo": "Mi agente, diseñado",
+        "sello": "25 de 25",
+        "ejemplo": "Lunes: lee a los clientes y me lo cuenta antes de las 9"
+      }
+    }
+  ]
+}

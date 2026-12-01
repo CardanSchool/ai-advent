@@ -1,0 +1,31 @@
+name: Enseña tu calendario
+description: Has hecho el calendario de adviento de tu producto con ai-advent. Déjalo aquí para que otros lo vean.
+title: "[Calendario] "
+labels: [calendario]
+body:
+  - type: input
+    id: enlace
+    attributes:
+      label: Dirección del calendario
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: producto
+    attributes:
+      label: Qué producto es y a quién va
+      description: En una frase.
+    validations:
+      required: true
+  - type: textarea
+    id: cambiarias
+    attributes:
+      label: Qué cambiarías de la herramienta
+      description: Opcional. Lo que te costó, lo que echaste en falta o lo que tu asistente no entendió.
+  - type: checkboxes
+    id: permiso
+    attributes:
+      label: Permiso
+      options:
+        - label: Cardan School puede enseñar este calendario en este repositorio y en sus redes, con el nombre del producto.
+          required: false

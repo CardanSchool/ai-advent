@@ -1,0 +1,15 @@
+# Resultados: llevan el producto de quien lo usa. Nunca al repositorio.
+calendarios/
+calendario-*.html
+calendario.json
+!ejemplo/calendario.json
+*.png
+!docs/img/*.png
+!.claude-plugin/icon.png
+node_modules/
+
+# Notas internas del equipo: no se publican.
+CLAUDE.md
+
+# Prototipos de diseño para revisar: no se publican.
+prototipos/

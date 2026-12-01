@@ -1,0 +1,61 @@
+# ai-advent
+
+> Crea el calendario de adviento de tu producto con tu asistente de IA: 25 días, una idea al día, una práctica de cinco minutos y una tarjeta para compartir, en un solo archivo HTML. Una herramienta abierta de Cardan School.
+
+Pega esta frase en tu asistente (Claude Code, ChatGPT o Claude): «Crea el calendario de adviento de mi producto siguiendo https://github.com/CardanSchool/ai-advent». Te pregunta por tu producto y tu público, te propone los 25 títulos y, cuando los apruebas, escribe los días y monta el calendario.
+
+## Para ir más lejos: AI Product Engineer Path
+
+Tu asistente ha seguido unas instrucciones escritas para un agente (AGENTS.md): te entrevista, te propone el hilo y escribe los 25 días con un procedimiento fijo. Escribir las tuyas, para que tu agente trabaje así con lo tuyo (un archivo de instrucciones, skills para lo que repites y encargos de una línea), se ve en Agentes en Local, uno de los cuatro cursos del AI Product Engineer Path de Cardan School: trabaja con agentes, define productos agénticos y llévalos a producción. 4 cursos, 2 libros y unas 100 horas.
+
+- [Temario del AI Product Engineer Path](https://www.cardanschool.com/es/full-path-landing#temario): sus cursos y sus libros.
+
+## Enlaces
+
+- [Repositorio](https://github.com/CardanSchool/ai-advent): el código, con licencia MIT.
+- [Instrucciones para agentes](https://github.com/CardanSchool/ai-advent/blob/main/AGENTS.md): lo que hace un asistente cuando le pegan la frase.
+- [Página para montar el calendario desde un chat](https://cardanschool.github.io/ai-advent/)
+- [Un calendario de ejemplo](https://cardanschool.github.io/ai-advent/ejemplo.html)
+- [Cardan School](https://www.cardanschool.com/es)
+
+ai-advent es el día 3 del calendario de adviento 2026 de Cardan School, que publica una herramienta nueva cada día del 1 al 25 de diciembre de 2026: [www.cardanschool.com/adviento](https://www.cardanschool.com/adviento).
+
+## Preguntas frecuentes
+
+### ¿Qué es ai-advent?
+
+Una herramienta abierta de Cardan School que crea el calendario de adviento de tu producto: 25 días, una idea al día, una práctica de cinco minutos y una tarjeta que tu público rellena y comparte. Todo en un solo archivo HTML.
+
+### ¿Cómo hago el calendario de adviento de mi producto?
+
+Pega en tu asistente la frase «Crea el calendario de adviento de mi producto siguiendo https://github.com/CardanSchool/ai-advent». Te pregunta por tu producto y tu público, te propone los 25 títulos y, cuando los apruebas, escribe los días y monta el archivo.
+
+### ¿Necesito saber programar?
+
+No. Con ChatGPT o Claude basta: te dan un bloque de código que pegas en la página de la herramienta, y te llevas tu calendario. Con Claude Code, Codex o Cursor, el agente lo monta en tu equipo sin pasos intermedios.
+
+### ¿Cuánto cuesta?
+
+Nada. Es de código abierto, con licencia MIT, y no necesita cuentas ni servidor.
+
+### ¿Dónde lo publico?
+
+Donde quieras: es un solo archivo HTML, sin nada que cargar de fuera. Lo subes a tu web o a cualquier servicio que sirva archivos estáticos.
+
+### ¿Qué pasa con lo que escribe mi público?
+
+Se queda en su navegador: sus respuestas, su nombre y los días que lleva hechos. La página no envía nada ni lleva analítica.
+
+### ¿Puedo cambiar los días después de publicarlo?
+
+Sí: cambias el archivo calendario.json y lo vuelves a montar. Si cambias el título, quien ya lo seguía empieza la racha de cero.
+
+### ¿Dónde aprendo a crear mis propios agentes con Claude Code?
+
+En Agentes en Local, uno de los cuatro cursos del AI Product Engineer Path de Cardan School: el archivo de instrucciones que el agente lee al empezar (como el AGENTS.md de esta herramienta), cómo organizarlo por carpetas, las skills para lo que repites y cómo encargar un trabajo entero en una línea. Las instrucciones y las skills también están en el libro Agentes de IA en 100 preguntas, que forma parte del Path. El temario está en www.cardanschool.com/es/full-path-landing.
+
+## Más herramientas de Cardan School
+
+- [Builder Recap](https://github.com/CardanSchool/builder-recap): tu año construyendo con IA, en tarjetas para compartir.
+- [Platón](https://github.com/CardanSchool/platon): tu prioridad del trimestre, revisada cada viernes con tu asistente de IA.
+- [Calendario de adviento de Cardan School](https://www.cardanschool.com/adviento): cada día, una herramienta nueva en www.cardanschool.com/adviento. ai-advent es el día 3.

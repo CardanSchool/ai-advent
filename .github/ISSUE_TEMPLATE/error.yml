@@ -1,0 +1,32 @@
+name: Algo no funciona
+description: La orden, la página o lo que hizo tu asistente no salió como esperabas.
+labels: [error]
+body:
+  - type: dropdown
+    id: donde
+    attributes:
+      label: Dónde
+      options:
+        - La orden (node bin/advent.mjs)
+        - La página, al pegar la respuesta de un asistente
+        - El calendario ya publicado
+        - Lo que hizo mi asistente siguiendo AGENTS.md
+    validations:
+      required: true
+  - type: input
+    id: asistente
+    attributes:
+      label: Asistente y sistema
+      placeholder: Claude Code en macOS, ChatGPT en el navegador…
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasó y qué esperabas
+    validations:
+      required: true
+  - type: textarea
+    id: salida
+    attributes:
+      label: Lo que dijo la orden o la página
+      description: Pega el error tal cual. Quita antes lo que no quieras que sea público.
+      render: text
